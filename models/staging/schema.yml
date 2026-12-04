@@ -1,10 +1,18 @@
 version: 2
-
+ 
 models:
   - name: stg_taxi_zones
     description: "Číselník taxi zón"
     columns:
       - name: location_id
+        tests:
+          - unique
+          - not_null
+ 
+  - name: stg_nyc_yellow_taxi
+    description: "Taxi zóny"
+    columns:
+      - name: VendorID
         tests:
           - unique
           - not_null
